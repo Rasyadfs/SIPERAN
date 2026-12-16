@@ -1,0 +1,48 @@
+{
+  "_keterangan": "Konfigurasi tabel WebAPI BPS SIPERAN. Hanya berisi ID domain/var/th — JANGAN simpan API key di sini (gunakan .streamlit/secrets.toml atau env BPS_API_KEY). var 543 = TPT menurut Provinsi (Februari/Agustus 2026); var 2824 = TPT menurut Jenis Kelamin dan Kabupaten/Kota (2025, hierarki provinsi->kab/kota dalam satu tabel domain 0000).",
+  "tables": [
+    {
+      "key": "provinsi",
+      "role": "provinsi",
+      "domain": "0000",
+      "var_id": "543",
+      "th": "125:126",
+      "tahun": 2026,
+      "periods": {
+        "tpt_februari_2026": "Februari 2026",
+        "tpt_agustus_2026": "Agustus 2026"
+      },
+      "dimensi_total": "Total"
+    },
+    {
+      "key": "kabkota",
+      "role": "kabkota",
+      "domain": "0000",
+      "var_id": "2824",
+      "th": "125",
+      "tahun": 2025,
+      "hierarki_provinsi": true,
+      "periode": "Tahun 2025",
+      "dimensi": {
+        "tpt_laki_laki": "Laki-Laki",
+        "tpt_perempuan": "Perempuan",
+        "tpt_total": "Jumlah"
+      }
+    },
+    {
+      "key": "provinsi_gender",
+      "role": "provinsi_gender",
+      "domain": "0000",
+      "var_id": "2824",
+      "th": "125",
+      "tahun": 2025,
+      "hierarki_provinsi": true,
+      "periode": "Tahun 2025",
+      "dimensi": {
+        "tpt_laki_laki_2025": "Laki-Laki",
+        "tpt_perempuan_2025": "Perempuan",
+        "tpt_total_2025": "Jumlah"
+      }
+    }
+  ]
+}

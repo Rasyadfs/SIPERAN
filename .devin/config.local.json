@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Exec(where python)",
+      "Exec(ls)",
+      "Exec(fd)",
+      "Exec(where winget)",
+      "Exec(find)",
+      "Exec(.venv/Scripts/python.exe)",
+      "Exec(cat)",
+      "Exec(./.venv/Scripts/python.exe)"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+# Virtual environment Python
+.venv/
+.venv-old/
+.venv.old/
+venv/
+
+# Cache & artifact Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Data cache & database runtime
+data/cache/
+*.db
+*.db-journal
+
+# Data indikator hasil impor pengguna (provenance lokal)
+data/indicators/
+
+# Rahasia & konfigurasi lokal Streamlit
+.streamlit/secrets.toml
+
+# File data sementara/ekspor
+*.log
