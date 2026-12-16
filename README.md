@@ -117,3 +117,18 @@ tests/                  Unit & integration tests (pytest)
 - Analisis korelasi bersifat observasional; tidak membuktikan sebab-akibat.
 - Jangan commit API key (`BPS_API_KEY` via secrets/environment) maupun data
   impor pengguna yang bersifat internal.
+
+## Deploy ke Streamlit Community Cloud
+
+1. Push repo ini ke GitHub (folder `SIPERAN` adalah root repo).
+2. Di [share.streamlit.io](https://share.streamlit.io), pilih repo & branch `main`;
+   entry point otomatis `app.py`, dependensi dari `requirements.txt`.
+3. Buka **Settings → Secrets** dan isi minimal:
+   ```toml
+   BPS_API_KEY = "<token BPS>"        # opsional — tanpa ini app fallback ke CSV data/raw
+   GEMINI_API_KEY = "<key Gemini>"    # opsional — Agen SIPERAN mode AI
+   ```
+4. Password admin default `admin123` — sebaiknya override via environment
+   variable `SIPERAN_ADMIN_PASSWORD` atau segera ganti setelah login.
+5. Database (`users.db`, audit) bersifat ephemeral di Cloud — dibuat ulang
+   otomatis saat deploy/restart; akun user perlu dibuat ulang.
